@@ -1,0 +1,167 @@
+/* ===== RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: #0d1117;
+  color: #f5f5f5;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  background: #161b22;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 1.8rem;
+  color: #58a6ff;
+  font-weight: bold;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+}
+
+.nav-links li {
+  margin-left: 25px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #c9d1d9;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #58a6ff;
+}
+
+/* ===== HERO ===== */
+.hero {
+  height: 90vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: linear-gradient(to right, #0d1117, #161b22);
+}
+
+.hero h2 {
+  font-size: 2.8rem;
+}
+
+.hero h3 {
+  color: #58a6ff;
+  margin-top: 10px;
+  font-size: 1.5rem;
+}
+
+.hero p {
+  margin: 15px 0;
+  color: #c9d1d9;
+  max-width: 600px;
+}
+
+.btn {
+  background: #238636;
+  color: white;
+  padding: 10px 25px;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #2ea043;
+}
+
+/* ===== SECTIONS ===== */
+section {
+  padding: 80px 50px;
+  text-align: center;
+}
+
+h2 {
+  font-size: 2.2rem;
+  color: #58a6ff;
+  margin-bottom: 25px;
+}
+
+/* ===== ABOUT ===== */
+.about p {
+  max-width: 700px;
+  margin: auto;
+  line-height: 1.8;
+  color: #c9d1d9;
+}
+
+/* ===== SKILLS ===== */
+.skills-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.skill-box {
+  background: #161b22;
+  padding: 25px;
+  border-radius: 10px;
+  transition: transform 0.3s;
+}
+
+.skill-box:hover {
+  transform: translateY(-5px);
+}
+
+/* ===== PROJECTS ===== */
+.project-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.project-card {
+  background: #161b22;
+  padding: 25px;
+  border-radius: 10px;
+  transition: transform 0.3s;
+}
+
+.project-card:hover {
+  transform: scale(1.05);
+}
+
+.project-card a {
+  color: #58a6ff;
+  text-decoration: none;
+  display: inline-block;
+  margin-top: 10px;
+}
+
+/* ===== CONTACT ===== */
+.contact p {
+  margin: 8px 0;
+}
+
+footer {
+  background: #161b22;
+  text-align: center;
+  padding: 20px;
+  font-size: 0.9rem;
+  color: #8b949e;
+}
